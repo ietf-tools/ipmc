@@ -61,7 +61,7 @@ Given that no structural or organizational changes are being made, this is follo
 
 ### Submitting Comments:
 
-Concerns or objections to adopting any portion of these amendments, should be communicated to the IPMC Directors within the 60 day notice period.  Such comments may be sent directly to the IPMC Directors (trustees@ietf.org) or to the public list TLP-INTEREST@IETF.ORG.
+Concerns or objections to adopting any portion of these amendments, should be communicated to the IPMC Directors within the 60 day notice period.  Such comments may be sent directly to the IPMC Directors (directors@ietf-ipm.org) or to the public list TLP-INTEREST@IETF.ORG.
 
 Helpful Links:
 
