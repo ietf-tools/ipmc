@@ -5,7 +5,7 @@ description: "How to contact the IETF IPMC"
 draft: false
 ---
 
-Email the IPMC Directors at [trustees@ietf.org](mailto:trustees@ietf.org).
+Email the IPMC Directors at [directors@ietf-ipm.org](mailto:directors@ietf-ipm.org).
 
 **IETF IPMC**  
 c/o AMS  
