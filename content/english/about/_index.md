@@ -10,7 +10,7 @@ The IETF Intellectual Property Management Corporation was created in 2023. For i
 
 #### Here's how to contact the IPMC:
 
-[trustees@ietf.org](mailto:trustees@ietf.org)
+[directors@ietf-ipm.org](mailto:directors@ietf-ipm.org)
 
 **IETF IPMC**  
 c/o AMS  
