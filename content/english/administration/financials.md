@@ -20,7 +20,7 @@ Monthly statements:
 [July 2026](/uploads/2026-07-ipmc-stmt.pdf)  
 [August 2026](/uploads/2026-08-ipmc-stmt.pdf)  
 [September 2026](/uploads/2026-09-ipmc-stmt.pdf) 
-[October 2026](/uploads/2026-10-ipmc-stmt.pdf)  
+[October 2026](/uploads/2026-10-ipmc-stmt.pdf)    
 [November 2026](/uploads/2026-11-ipmc-stmt.pdf)  
 
 ## 2025
