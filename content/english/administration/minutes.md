@@ -18,7 +18,7 @@ The IETF IPMC Board of Directors generally meets monthly, including during each 
 [August 12, 2026](/uploads/2026-08-12-board-minutes.pdf)   
 [September 09, 2026](/uploads/2026-09-09-board-minutes.pdf)    
 [October 14, 2026](/uploads/2026-10-14-board-minutes.pdf)  
-[November 11, 2026](/uploads/2026-11-11-board-minutes.pdf). 
+[November 11, 2026](/uploads/2026-11-11-board-minutes.pdf)  
 
 
 ## 2025
